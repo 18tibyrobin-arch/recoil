@@ -1,0 +1,11 @@
+{
+    "dpi": 1200,
+    "sens_vertical": 4.0,
+    "sens_horizontal": 4.0,
+    "ads_mode": "standard",
+    "ads_custom": 50.0,
+    "scale_by_dpi": false,
+    "humanize_enabled": true,
+    "humanize_strength": 0.35,
+    "humanize_ramp_ms": 15
+}
